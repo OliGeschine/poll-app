@@ -1,0 +1,8 @@
+# Normalize text file line endings
+* text=auto eol=lf
+
+# Binary font files
+*.ttf binary
+*.woff binary
+*.woff2 binary
+*.otf binary
