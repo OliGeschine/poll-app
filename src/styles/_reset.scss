@@ -1,0 +1,73 @@
+// Consistent box model
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+// Reset default margins
+body,
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+p,
+figure,
+blockquote {
+  margin: 0;
+}
+
+// Base document layout
+body {
+  min-height: 100vh;
+  min-height: 100dvh;
+}
+
+// Responsive media
+img,
+picture,
+video,
+canvas {
+  display: block;
+  max-width: 100%;
+}
+
+img,
+video {
+  height: auto;
+}
+
+// Consistent form typography
+button,
+input,
+textarea,
+select {
+  font: inherit;
+  color: inherit;
+}
+
+// Interactive elements
+button:not(:disabled) {
+  cursor: pointer;
+}
+
+button:disabled {
+  cursor: not-allowed;
+}
+
+textarea {
+  resize: vertical;
+}
+
+// Prevent text overflow
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+p {
+  overflow-wrap: break-word;
+}

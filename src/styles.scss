@@ -1,1 +1,12 @@
-/* You can add global styles to this file, and also import other style files */
+@use 'typography';
+@use 'variables' as vars;
+@use 'reset';
+
+body{
+  font-family: vars.$font-primary;
+  font-size: vars.$font-size-base;
+  font-weight: vars.$font-weight-regular;
+  line-height: vars.$line-height-normal;
+  background-color: vars.$color-background;
+  color: vars.$color-text-primary;
+}

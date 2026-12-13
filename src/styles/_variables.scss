@@ -1,0 +1,96 @@
+// Orange colors
+$color-orange-100: #FFECCD;
+$color-orange-200: #FEE9D4;
+$color-orange-300: #FFCFA1;
+$color-orange-500: #FFB770;
+$color-orange-600: #FBB671;
+$color-orange-700: #D79451;
+
+// Purple colors
+$color-purple-50: #FAF5FE;
+$color-purple-100: #F4E9FB;
+$color-purple-400: #914EA5;
+$color-purple-500: #8A38F5;
+$color-purple-600: #6C5690;
+$color-purple-900: #290657;
+
+// Neutral colors
+$color-white: #FFFFFF;
+$color-off-white: #FEFDFF;
+$color-gray-100: #EDEDED;
+$color-gray-300: #D9D9D9;
+$color-dark-700: #35273A;
+$color-dark-900: #221227;
+
+// Semantic colors
+$color-primary: $color-orange-500;
+$color-secondary: $color-purple-600;
+$color-background: $color-purple-50;
+$color-surface: $color-white;
+$color-text-primary: $color-dark-900;
+$color-text-secondary: $color-dark-700;
+$color-border: $color-gray-300;
+
+// Font families
+$font-primary: 'Mulish', sans-serif;
+$font-secondary: 'Nokora', sans-serif;
+$font-display: 'Nerko One', cursive;
+
+// Font sizes
+$font-size-sm: 0.875rem;
+$font-size-base: 1rem;
+$font-size-md: 1.125rem;
+$font-size-lg: 1.25rem;
+$font-size-xl: 1.5rem;
+$font-size-xxl: 1.625rem;
+$font-size-display: 5rem;
+
+// Font weights
+$font-weight-regular: 400;
+$font-weight-medium: 500;
+$font-weight-semibold: 600;
+$font-weight-bold: 700;
+$font-weight-extrabold: 800;
+$font-weight-black: 900;
+
+// Line heights
+$line-height-tight: 1.2;
+$line-height-normal: 1.5;
+$line-height-relaxed: 1.75;
+
+// Spacing
+$spacing-0: 0;
+$spacing-1: 0.25rem;
+$spacing-2: 0.5rem;
+$spacing-3: 0.75rem;
+$spacing-4: 1rem;
+$spacing-5: 1.25rem;
+$spacing-6: 1.5rem;
+$spacing-8: 2rem;
+$spacing-10: 2.5rem;
+$spacing-12: 3rem;
+$spacing-16: 4rem;
+$spacing-20: 5rem;
+
+// Border radius
+$radius-none: 0;
+$radius-xs: 2px;
+$radius-sm: 3px;
+$radius-md: 6px;
+$radius-lg: 10px;
+$radius-full: 9999px;
+
+// Border widths
+$border-width-thin: 1px;
+$border-width-normal: 1.5px;
+$border-width-thick: 2px;
+
+// Breakpoints
+$breakpoint-mobile: 480px;
+$breakpoint-tablet: 768px;
+$breakpoint-desktop: 1024px;
+$breakpoint-wide: 1440px;
+
+// Container widths
+$container-max-width: 1440px;
+$container-content-width: 1200px;
