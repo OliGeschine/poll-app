@@ -1,0 +1,28 @@
+@use 'variables' as vars;
+@use 'mixins' as mixins;
+
+:host {
+  display: block;
+}
+
+.header {
+  padding-top: vars.$header-padding-top-mobile;
+
+  @include mixins.respond-to(vars.$breakpoint-desktop) {
+    padding-top: vars.$header-padding-top-desktop;
+  }
+}
+
+.header-container {
+  @include mixins.flex(row, flex-start, center);
+}
+
+.logo-link {
+  display: inline-flex;
+
+  @include mixins.focus-ring;
+}
+
+.logo {
+  display: block;
+}

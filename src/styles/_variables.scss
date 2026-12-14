@@ -93,4 +93,8 @@ $breakpoint-wide: 1440px;
 
 // Container widths
 $container-max-width: 1440px;
-$container-content-width: 1200px;
+$container-content-width: 1220px;
+
+// Header spacing
+$header-padding-top-mobile: $spacing-12;
+$header-padding-top-desktop: 2.5rem;
