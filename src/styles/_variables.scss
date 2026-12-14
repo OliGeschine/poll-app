@@ -25,11 +25,14 @@ $color-dark-900: #221227;
 // Semantic colors
 $color-primary: $color-orange-500;
 $color-secondary: $color-purple-600;
-$color-background: $color-purple-50;
-$color-surface: $color-white;
-$color-text-primary: $color-dark-900;
-$color-text-secondary: $color-dark-700;
+$color-background: $color-dark-700;
+$color-surface: $color-purple-50;
+$color-text-primary: $color-white;
+$color-text-secondary: $color-orange-300;
+$color-text-on-light: $color-dark-700;
 $color-border: $color-gray-300;
+$color-focus-on-dark: $color-purple-50;
+$color-focus-on-light: $color-purple-900;
 
 // Font families
 $font-primary: 'Mulish', sans-serif;

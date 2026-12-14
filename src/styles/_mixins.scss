@@ -34,9 +34,9 @@
 }
 
 // Accessible keyboard focus
-@mixin focus-ring {
+@mixin focus-ring($color: vars.$color-focus-on-dark) {
   &:focus-visible {
-    outline: vars.$border-width-thick solid vars.$color-purple-900;
+    outline: vars.$border-width-thick solid $color;
     outline-offset: vars.$spacing-1;
   }
 }
